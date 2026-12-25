@@ -1,47 +1,53 @@
 <p align="center">
-  <a href="https://jeremykenedy.github.io/magic-8-ball-public/"><img src="art/icon.png" width="96" alt="8 Ball for iPhone and Apple Watch"></a>
+  <a href="https://github.com/jeremykenedy/magic-8-ball-public#gh-light-mode-only"><picture><source media="(max-width: 600px)" srcset="art/banner-mobile-light.b2dca44bf848.svg"><img src="art/banner-light.84305d1f6581.svg#gh-light-mode-only" alt="8 Ball for iPhone, Apple Watch and iPad" width="800"></picture></a>
+  <a href="https://github.com/jeremykenedy/magic-8-ball-public#gh-dark-mode-only"><picture><source media="(max-width: 600px)" srcset="art/banner-mobile-dark.c42a7316b0d2.svg"><img src="art/banner-dark.f055b0228b11.svg#gh-dark-mode-only" alt="8 Ball for iPhone, Apple Watch and iPad" width="800"></picture></a>
 </p>
 
-<h1 align="center">8 Ball</h1>
-
-<p align="center">Think of a yes or no question. Shake your iPhone or Apple Watch, or tap <strong>Shake</strong>, to watch the answer rise through the ink.</p>
+<p align="center">Think of a yes or no question. Tap <strong>Shake</strong> and watch your answer rise through the ink.</p>
 
 <p align="center">
-  <a href="https://jeremykenedy.github.io/magic-8-ball-public/">App preview</a> |
-  <a href="https://jeremykenedy.github.io/magic-8-ball-public/support.html">Support</a> |
-  <a href="https://jeremykenedy.github.io/magic-8-ball-public/privacy.html">Privacy policy</a>
+  <a href="https://jeremykenedy.github.io/magic-8-ball-public/#iphone">iPhone preview</a> |
+  <a href="https://jeremykenedy.github.io/magic-8-ball-public/#watch">Apple Watch preview</a> |
+  <a href="https://jeremykenedy.github.io/magic-8-ball-public/#ipad">iPad preview</a>
 </p>
 
 ## Table of Contents
 
-[Features](#features) | [Screenshots](#screenshots) | [Requirements](#requirements) | [Support](#support) | [License](#license)
+[Features](#features) | [Screenshots](#screenshots) | [Device support](#device-support) | [Documentation](#documentation) | [License](#license)
 
 ## Features
 
 | Feature | How it works | Guide |
 | --- | --- | --- |
-| Shake or tap | A blue triangle turns in the ink and settles against the glass. | [How to play](https://jeremykenedy.github.io/magic-8-ball-public/support.html#play) |
-| Apple Watch | Shake your wrist or tap **Shake**, then tap the ball to enlarge the answer. | [How to play](https://jeremykenedy.github.io/magic-8-ball-public/support.html#play) |
-| Offline answers | Your device picks from 20 answers and never repeats one twice in a row. | [See a reveal](docs/screenshots.md#asking-a-question) |
-| Accessibility | VoiceOver reads each answer. Reduce Motion replaces the animation with a fade. | [Accessibility settings](https://jeremykenedy.github.io/magic-8-ball-public/support.html#accessibility) |
-| Privacy | Your question stays with you. Analytics is off until you choose to share on iPhone. The Watch app sends no data. | [Privacy choices](https://jeremykenedy.github.io/magic-8-ball-public/privacy.html#choices) |
+| Offline answers | Your device picks from 20 answers without repeating one twice in a row. | [How to play](https://jeremykenedy.github.io/magic-8-ball-public/support.html#play) |
+| Accessibility | VoiceOver reads the answer. Reduce Motion replaces the animation with a fade. | [Accessibility settings](https://jeremykenedy.github.io/magic-8-ball-public/support.html#accessibility) |
+| Privacy | Keep your question to yourself. Analytics is optional on iPhone and iPad. Apple Watch sends no data. | [Privacy choices](https://jeremykenedy.github.io/magic-8-ball-public/privacy.html#choices) |
 
 ## Screenshots
 
 <p align="center">
-  <a href="art/screenshots/answer-iphone-17-pro.jpg"><img src="art/screenshots/answer-iphone-17-pro.jpg" width="260" alt="The answer No Doubt appears in the blue triangle above the Shake button" title="An answer on iPhone 17 Pro"></a>
-  <a href="art/screenshots/answer-apple-watch-series-11.jpg"><img src="art/screenshots/answer-apple-watch-series-11.jpg" width="180" alt="The answer Very Likely appears in the blue triangle on Apple Watch above the Shake button" title="An answer on Apple Watch Series 11"></a>
+  <a href="art/screenshots/answer-iphone-17-pro.jpg"><img src="art/screenshots/answer-iphone-17-pro.jpg" width="180" alt="No Doubt on iPhone above the Shake button" title="iPhone 17 Pro"></a>
+  <a href="art/screenshots/answer-apple-watch-series-11.jpg"><img src="art/screenshots/answer-apple-watch-series-11.jpg" width="146" alt="Very Likely on Apple Watch" title="Apple Watch Series 11"></a>
+  <a href="art/screenshots/portrait-ipad-pro.jpg"><img src="art/screenshots/portrait-ipad-pro.jpg" width="292" alt="Go For It on iPad in portrait with controls below the ball" title="iPad Pro"></a>
 </p>
 
-<p align="center">Captured on the iPhone 17 Pro and Apple Watch Series 11 simulators. <a href="docs/screenshots.md">View all screens</a></p>
+Captured on iPhone 17 Pro, Apple Watch Series 11 and iPad Pro simulators. [View the full gallery](docs/screenshots.md).
 
-## Requirements
+## Device support
 
-8 Ball runs on iPhone with iOS 17 or later and on Apple Watch with watchOS 10 or later. You can play offline without an account. Answers are random and for entertainment only.
+| Preview | Minimum system | Controls |
+| --- | --- | --- |
+| [iPhone](https://jeremykenedy.github.io/magic-8-ball-public/support.html#iphone) | iOS 17 | Shake the phone or tap **Shake**. |
+| [Apple Watch](https://jeremykenedy.github.io/magic-8-ball-public/support.html#watch) | watchOS 10 | Shake your wrist or tap **Shake**. Tap the ball to zoom. |
+| [iPad](https://jeremykenedy.github.io/magic-8-ball-public/support.html#ipad) | iPadOS 17 | Shake, tap **Shake** or press **Space** on a connected keyboard. |
 
-## Support
+Play offline without an account. Answers are random and for entertainment only.
 
-Visit [8 Ball support](https://jeremykenedy.github.io/magic-8-ball-public/support.html) or email [Jeremy Kenedy](mailto:jeremykenedy@gmail.com). For privacy or deletion requests, see the [privacy policy](https://jeremykenedy.github.io/magic-8-ball-public/privacy.html#contact).
+## Documentation
+
+[App previews](https://jeremykenedy.github.io/magic-8-ball-public/) | [Screenshots](docs/screenshots.md) | [Support](https://jeremykenedy.github.io/magic-8-ball-public/support.html) | [Privacy policy](https://jeremykenedy.github.io/magic-8-ball-public/privacy.html)
+
+For help, email [Jeremy Kenedy](mailto:jeremykenedy@gmail.com). For privacy or deletion requests, see [contact and deletion requests](https://jeremykenedy.github.io/magic-8-ball-public/privacy.html#contact).
 
 ## License
 
