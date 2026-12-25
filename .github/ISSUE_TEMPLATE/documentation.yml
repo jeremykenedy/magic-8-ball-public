@@ -1,0 +1,17 @@
+name: Documentation correction
+description: Flag a missing step, inaccurate description, or outdated screenshot.
+labels: [documentation]
+body:
+  - type: input
+    id: location
+    attributes:
+      label: Page and section
+    validations:
+      required: true
+  - type: textarea
+    id: correction
+    attributes:
+      label: What needs to change?
+      description: Include the step you tried and what happened. Leave out personal information and private messages.
+    validations:
+      required: true

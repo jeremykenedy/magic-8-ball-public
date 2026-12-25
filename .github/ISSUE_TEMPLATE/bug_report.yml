@@ -1,0 +1,24 @@
+name: Bug report
+description: Report a problem with the iPhone app.
+labels: [bug]
+body:
+  - type: input
+    id: environment
+    attributes:
+      label: Device, iOS version, and app version
+      placeholder: iPhone 17 Pro simulator, iOS 26.5, 8 Ball 1.0.0
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: Include whether you tapped Shake or shook the phone. Leave out your question and any private data.
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: What happened and what did you expect?
+    validations:
+      required: true

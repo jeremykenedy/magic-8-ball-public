@@ -1,0 +1,16 @@
+name: Feature request
+description: Suggest a change to the 8 Ball experience.
+labels: [enhancement]
+body:
+  - type: textarea
+    id: need
+    attributes:
+      label: What are you trying to do?
+    validations:
+      required: true
+  - type: textarea
+    id: behavior
+    attributes:
+      label: How should the app respond?
+    validations:
+      required: true

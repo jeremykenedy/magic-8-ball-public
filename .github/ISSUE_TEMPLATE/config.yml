@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: 8 Ball support
+    url: https://jeremykenedy.github.io/magic-8-ball-public/support.html
+    about: Get help with the app or contact Jeremy Kenedy directly.
+  - name: Privacy and data requests
+    url: https://jeremykenedy.github.io/magic-8-ball-public/privacy.html#contact
+    about: Send personal requests privately instead of posting them in a public issue.
