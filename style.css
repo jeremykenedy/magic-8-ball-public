@@ -33,6 +33,9 @@ article { max-width: 36rem; margin: clamp(2rem, 5vw, 4rem) auto 4rem }
 .hero h1 { font-size: clamp(3.7rem, 7vw, 5.6rem); line-height: 1.02 }
 .hero p { max-width: 27rem; font-size: 1.14rem }
 .hero small { display: block; margin-top: 1.25rem; color: var(--blue); font-size: .88rem }
+.wrist { border-top: 1px solid var(--edge) }
+.wrist h2 { font-size: clamp(2rem, 4vw, 2.8rem); margin-top: 0 }
+.wrist video { width: min(100%, 11.5rem); border-radius: 23% / 19% }
 video {
   display: block; width: min(100%, 15.5rem); height: auto; margin: auto;
   border-radius: 15% / 7%; background: var(--ink);
